@@ -1,0 +1,6 @@
+(^|\.)justanswer\.
+(^|\.)howly\.
+(^|\.)ask\-crew\.
+(^|\.)anyexperts\.
+(^|\.)chatwithtechsupport\.
+(^|\.)techsupportchat\.
